@@ -5,10 +5,10 @@ import type { FeeConstants, ParsedContract } from '../src/lib/types';
 import dpnsContract from './fixtures/dpns-contract.json';
 import dpnsContestedContract from './fixtures/dpns-contract-contested-unique-index.json';
 import tokenContract from './fixtures/token-example-contract.json';
-import { PLATFORM_V5_0_3 } from './fixtures/platform-v5.0.3';
+import { PLATFORM_V5_1_1 } from './fixtures/platform-v5.1.1';
 import { DEFAULT_FEE_CONSTANTS } from '../src/lib/constants';
 
-const { v3 } = PLATFORM_V5_0_3;
+const { v3 } = PLATFORM_V5_1_1;
 
 describe('estimateContractFee', () => {
   it('includes the protocol 14 once-per-identity surcharge', () => {

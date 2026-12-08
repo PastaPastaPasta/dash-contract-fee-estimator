@@ -4,7 +4,7 @@ import { estimateContractFee } from '../src/lib/estimator';
 import { parseContractJson } from '../src/lib/parser';
 import { EXAMPLES } from '../src/ui/examples';
 import { BUNDLED_FEE_TABLE, DEFAULT_FEE_CONSTANTS } from '../src/lib/constants';
-import { PLATFORM_V5_0_3 } from './fixtures/platform-v5.0.3';
+import { PLATFORM_V5_1_1 } from './fixtures/platform-v5.1.1';
 
 describe('network fee schedules', () => {
   it('selects the historical and current protocol boundaries', () => {
@@ -16,7 +16,7 @@ describe('network fee schedules', () => {
     expect(scheduleLabel('v3.rs')).toBe('v3 · protocols 14–15');
     const tokens = { tokens: { '0': { distributionRules: { oncePerIdentityDistribution: {} } } } };
     expect(BUNDLED_SCHEDULES[scheduleForProtocol(15)!]).toBe(BUNDLED_SCHEDULES[scheduleForProtocol(14)!]);
-    expect(estimateContractFee(tokens, PLATFORM_V5_0_3.v3).totalCredits).toBe(30_000_000_000);
+    expect(estimateContractFee(tokens, PLATFORM_V5_1_1.v3).totalCredits).toBe(30_000_000_000);
   });
   it('retains the protocol 14 surcharge only in v3', () => {
     expect(BUNDLED_SCHEDULES['v2.rs'].tokenUsesOncePerIdentityDistributionFee).toBeUndefined();
