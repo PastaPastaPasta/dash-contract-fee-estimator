@@ -1,10 +1,10 @@
 import type { FeeConstants } from '../../src/lib/types';
 
-export const PLATFORM_V5_0_3 = {
-  tag: 'v5.0.3',
-  revision: '5e9aff1c4835299773095494a7a1c53506d5b0f9',
-  committedAt: '2026-11-04T00:43:26+07:00',
-  sourceDate: '3 Nov 2026',
+export const PLATFORM_V5_1_1 = {
+  tag: 'v5.1.1',
+  revision: 'e7af551dec01c30683dfd231822d5c350628a95f',
+  committedAt: '2026-11-27T15:11:21Z',
+  sourceDate: '27 Nov 2026',
   v3: {
     baseContractRegistrationFee: 10_000_000_000,
     documentTypeRegistrationFee: 2_000_000_000,
